@@ -1152,6 +1152,8 @@ Step-by-step environment setup for a new engineer:
 
 Covers: git branching conventions, environment isolation, secrets management, backlog ownership, multi-FDE Bolt rhythm, PR checklist, merge conflict resolution (including AI-assisted resolution), team leader review guidelines, and common anti-patterns.
 
+The PR checklist includes: `skills/review-checklist.md` run before the PR is opened (a run after the merge is a source of findings, not the gate), flagged items addressed, and the result stated in the PR body. The unit branch setup steps also tell the engineer to run `skills/review-checklist.md` and put its result in the PR body.
+
 ---
 
 ## Step 6 — Write the Ops Templates
